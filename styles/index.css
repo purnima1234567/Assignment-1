@@ -48,6 +48,15 @@ nav .menu-content {
     padding: 150px 0;
 } 
 
+.dot{
+  width: 8px;
+  height: 8px;
+  background: #2ecc71;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(46, 204, 113, 0.35);
+  display: inline-block;
+}
+
 #banner {
     background-image: url("../assets/hero-bg.png");
     }
